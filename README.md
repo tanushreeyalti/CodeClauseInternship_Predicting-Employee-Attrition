@@ -1,29 +1,30 @@
-**Predicting Employee Attrition**
-This project predicts whether an employee is likely to leave a company using various machine learning algorithms.
-It analyzes employee attributes such as age, salary, job satisfaction, years at the company, and more to determine attrition risk.
 
-📌 **Dataset**
-Source: IBM HR Analytics Employee Attrition Dataset – Kaggle
+📌 Predicting Employee Attrition
+A machine learning project that predicts whether an employee is likely to leave the company based on various workplace and personal factors.
+The project explores different ML models and visualizations to better understand employee attrition trends.
 
-Format: CSV file containing employee details with target labels:
+📂 Dataset
+Source: IBM HR Analytics Employee Attrition Dataset
 
-Yes = Employee will leave
+Target Variable: Attrition (Yes / No)
 
-No = Employee will stay
+Features: Age, Job Role, Monthly Income, Job Satisfaction, Years at Company, etc.
 
-🚀 **Technologies Used
-Python (Jupyter Notebook)**
+🛠 Technologies Used
+Python 3.x
 
-**Libraries:**
+Jupyter Notebook
+
+Libraries:
 
 pandas, numpy → Data handling
 
-matplotlib, seaborn → Data visualization
+matplotlib, seaborn → Visualization
 
-scikit-learn → Machine learning models and evaluation
+scikit-learn → ML models and evaluation
 
-🧠 **Machine Learning Models Implemented
-Logistic Regression**
+📊 Models Implemented
+Logistic Regression
 
 Decision Tree Classifier
 
@@ -31,47 +32,27 @@ Random Forest Classifier
 
 K-Nearest Neighbors (KNN)
 
-📊**Visualizations**
+🔍 Visualizations
 Correlation heatmap
 
-Feature importance plots
+Feature importance chart
 
-Confusion matrix
+Confusion matrices
 
 ROC curves
 
-📂 **Project Structure**
+📁 Project Structure
 bash
 Copy
 Edit
 Employee-Attrition-Prediction/
-│── employee_attrition.csv    # Dataset
-│── attrition_analysis.ipynb  # Jupyter Notebook with code
-│── README.md                 # Documentation
-│── images/                   # Visualization outputs
-📈 **Model Performance Example**
+│── employee_attrition.csv        # Dataset
+│── attrition_analysis.ipynb      # Jupyter Notebook code
+│── README.md                     # Documentation
+│── images/                       # Visualization outputs
+📈 Example Model Performance
 Model	Accuracy
 Logistic Regression	84%
 Decision Tree	79%
 Random Forest	88%
 KNN	82%
-
-⚡ **How to Run**
-Clone this repository:
-
-bash
-Copy
-Edit
-git clone https://github.com/yourusername/Employee-Attrition-Prediction.git
-Install required dependencies:
-
-bash
-Copy
-Edit
-pip install -r requirements.txt
-Open Jupyter Notebook:
-
-bash
-Copy
-Edit
-jupyter notebook attrition_analysis.ipynb
